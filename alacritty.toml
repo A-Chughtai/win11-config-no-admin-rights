@@ -1,0 +1,88 @@
+# ==============================================================================
+# ALACRITTY CONFIGURATION - GRUVBOX DARK + NERD FONT
+# ==============================================================================
+
+[window]
+padding = { x = 12, y = 12 }
+dynamic_padding = true
+decorations = "full"
+opacity = 0.95
+
+[scrolling]
+history = 10000
+multiplier = 3
+
+# ==============================================================================
+# FONTS - JetBrainsMono Nerd Font
+# ==============================================================================
+
+[font]
+size = 11.0
+
+[font.normal]
+family = "JetBrainsMono Nerd Font"
+style = "Regular"
+
+# ==============================================================================
+# COLORS - GRUVBOX DARK
+# ==============================================================================
+
+[colors.primary]
+background = "#282828"
+foreground = "#ebdbb2"
+dim_foreground = "#a89984"
+
+[colors.cursor]
+text = "#282828"
+cursor = "#fabd2f"
+
+[colors.normal]
+black   = "#282828"
+red     = "#cc241d"
+green   = "#98971a"
+yellow  = "#d79921"
+blue    = "#458588"
+magenta = "#b16286"
+cyan    = "#689d6a"
+white   = "#a89984"
+
+[colors.bright]
+black   = "#928374"
+red     = "#fb4934"
+green   = "#b8bb26"
+yellow  = "#fabd2f"
+blue    = "#83a598"
+magenta = "#d3869b"
+cyan    = "#8ec07c"
+white   = "#ebdbb2"
+
+# ==============================================================================
+# WINDOWS SPECIFIC SETTINGS
+# ==============================================================================
+
+[general]
+working_directory = 'C:\Users\YOUR_NAME'
+
+[terminal.shell]
+program = 'C:\Users\YOUR_NAME\AppData\Local\Programs\Git\bin\bash.exe'
+args = ["--login", "-i"]
+
+[env]
+TERM = "xterm-256color"   # helps when you SSH to other machines
+
+[cursor]
+style = { shape = "Block", blinking = "On" }
+blink_interval = 500
+
+[mouse]
+hide_when_typing = true
+
+[selection]
+save_to_clipboard = true  # select to copy
+
+# Shift+Enter sends Escape + Enter, which Claude Code reads as a new line
+# (with or without psmux/tmux)
+[[keyboard.bindings]]
+key = "Enter"
+mods = "Shift"
+chars = "\u001b\r"
