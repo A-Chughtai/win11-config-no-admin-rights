@@ -61,10 +61,10 @@ white   = "#ebdbb2"
 # ==============================================================================
 
 [general]
-working_directory = 'C:\Users\abdullah.salman'
+working_directory = 'C:\Users\YOUR_NAME'
 
 [terminal.shell]
-program = 'C:\Users\abdullah.salman\AppData\Local\Programs\Git\bin\bash.exe'
+program = 'C:\Users\YOUR_NAME\AppData\Local\Programs\Git\bin\bash.exe'
 args = ["--login", "-i"]
 
 [env]
